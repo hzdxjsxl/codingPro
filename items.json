@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "gold_bar",
+      "name": "黄金条",
+      "price": 120000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=gold%20bar%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "diamond",
+      "name": "钻石",
+      "price": 80000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=diamond%20gem%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "cash",
+      "name": "现金",
+      "price": 50000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cash%20money%20stack%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "watch",
+      "name": "名表",
+      "price": 45000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxury%20watch%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "laptop",
+      "name": "笔记本电脑",
+      "price": 35000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=laptop%20computer%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "phone",
+      "name": "智能手机",
+      "price": 25000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=smartphone%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "medkit",
+      "name": "医疗包",
+      "price": 15000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=medkit%20medical%20kit%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "ammo",
+      "name": "弹药箱",
+      "price": 10000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ammo%20box%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "food",
+      "name": "食品",
+      "price": 5000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=food%20rations%20in%20delta%20force%20game%20style&image_size=square"
+    },
+    {
+      "id": "water",
+      "name": "饮用水",
+      "price": 3000,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=water%20bottle%20in%20delta%20force%20game%20style&image_size=square"
+    }
+  ]
+}
